@@ -62,7 +62,6 @@ You need to download the converted MLX models locally or use Hugging Face paths.
 * Expert: `mlx-community/Meta-Llama-3.1-8B-Instruct-4bit`
 * Router/Drafter: `mlx-community/Llama-3.2-1B-Instruct-4bit`
 
-3. **Download Models**
 Run the following commands to download the quantized models locally:
 
 ```bash
@@ -75,9 +74,11 @@ git clone [https://huggingface.co/mlx-community/Meta-Llama-3.1-8B-Instruct-4bit]
 # Download Router (1B)
 git clone [https://huggingface.co/mlx-community/Llama-3.2-1B-Instruct-4bit](https://huggingface.co/mlx-community/Llama-3.2-1B-Instruct-4bit)
 
+```
+
 ## 🚀 Usage
 
-Update the model paths in `main.py` (or whatever you named your script) and run:
+Update the model paths in `test_speculative.py` and run:
 
 ```bash
 python test_speculative.py
