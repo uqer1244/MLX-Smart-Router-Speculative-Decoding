@@ -45,7 +45,7 @@ graph TD
 
 1. **Clone this repository**
 ```bash
-git clone [https://github.com/YOUR_USERNAME/mlx-smart-router.git](https://github.com/YOUR_USERNAME/mlx-smart-router.git)
+git clone https://github.com/uqer1244/MLX-Smart-Router-Speculative-Decoding.git
 cd mlx-smart-router
 
 ```
