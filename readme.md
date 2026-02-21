@@ -69,10 +69,10 @@ Run the following commands to download the quantized models locally:
 mkdir -p mlx_models && cd mlx_models
 
 # Download Expert (8B)
-git clone [https://huggingface.co/mlx-community/Meta-Llama-3.1-8B-Instruct-4bit](https://huggingface.co/mlx-community/Meta-Llama-3.1-8B-Instruct-4bit)
+git clone https://huggingface.co/mlx-community/Meta-Llama-3.1-8B-Instruct-4bit
 
 # Download Router (1B)
-git clone [https://huggingface.co/mlx-community/Llama-3.2-1B-Instruct-4bit](https://huggingface.co/mlx-community/Llama-3.2-1B-Instruct-4bit)
+git clone https://huggingface.co/mlx-community/Llama-3.2-1B-Instruct-4bit
 
 ```
 
